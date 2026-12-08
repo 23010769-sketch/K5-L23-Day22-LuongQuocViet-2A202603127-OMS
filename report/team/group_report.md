@@ -2,16 +2,38 @@
 
 ## Seat map và bộ dữ liệu
 
-Ghi ca, mã gói, seat map áp dụng và giấy phép SVIRO.
+Nhóm làm ca sáng `class-a`, mã gói `class-a-student`. Seat map áp dụng là
+`config/seat_maps/zoe_rear.json`: camera chỉ quan sát S3, S4, S5; S1/S2 là
+`not_present`. Ảnh là SVIRO synthetic, giấy phép CC BY-NC-SA 4.0.
 
 ## Before/after và ca khó
 
-Ghi tên ảnh, mã annotation khi có, bất đồng giữa hai lượt gán và cách reviewer xử lý. Nêu trường hợp pose chưa đủ scope kèm bằng chứng.
+Bản `before` được lưu tại `exports/before/`; bản `after` tại `exports/after/`.
+Trên CVAT đã tạo task OMS **#33** và task Pose **#34**. Task OMS có 20 ảnh,
+4 job × 5 ảnh, segment 5/overlap 0; task Pose có 8 ảnh, 2 job × 4 ảnh,
+segment 4/overlap 0. Prelabel OMS và bản XML pose đã được import để nhóm tiếp
+tục đối chiếu trực quan.
+Các ca cần review gồm w08, w09, w10, w13, w14, w17, w18 và w20; chi tiết nằm
+trong `qc/review_log.csv`. Checker sau chuẩn hóa: 20 ảnh, 37 box, 8 pose,
+0 ERROR và 15 REVIEW. Các skeleton pose cần reviewer xác nhận trực tiếp trong
+CVAT trước khi bàn giao chính thức.
 
 ## QC và quyết định bàn giao
 
-Liên kết phiếu QC và review log. Ghi Release, Hold hoặc Rework cùng căn cứ.
+Phiếu QC ở `qc/qc_form.csv`, review log ở `qc/review_log.csv`. Trạng thái
+hiện tại là **Hold** cho tới khi reviewer xác nhận trực tiếp các điểm pose và
+15 trường hợp REVIEW; chưa nên gắn Release chỉ dựa trên checker offline.
 
 ## Phân công và lệnh chạy lại
 
-Liên kết TEAM.md. Ghi lệnh dùng để chuẩn hóa, chạy checker và kiểm bài nộp.
+Phân công chi tiết ở `TEAM.md`; phần của Ánh gồm OMS w08, w09, w10, w18,
+w19, w20; pose w09, w20; độc lập OMS w17; độc lập pose w13; tổng hợp QC,
+review log và báo cáo.
+
+Các lệnh tái lập:
+
+```text
+python -m oms_lab normalize --input exports/after --manifest work/images.jsonl --out work/after
+python -m oms_lab check --input work/after --out reports/after --config config/lab.yaml
+python -m pytest -q
+```

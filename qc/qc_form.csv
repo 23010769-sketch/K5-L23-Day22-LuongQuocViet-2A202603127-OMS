@@ -1,0 +1,9 @@
+item,question,answer,evidence,reviewer
+1,Mọi person kể cả trẻ đã có box?,yes,"d22_wa01.jpg; d22_wa08.jpg; d22_wa20.jpg; reports/after/summary.json",Ánh
+2,Mọi child_seat kể cả ghế trống đã có box?,yes,"d22_wa04.jpg; d22_wa10.jpg; d22_wa17.jpg; d22_wa20.jpg",Ánh
+3,Seat đúng seat map và trùng ghế có lý do?,yes,"config/seat_maps/zoe_rear.json; reports/after/issues.csv",Ánh
+4,Age có căn cứ và ca nghi trẻ đã can_review?,yes,"d22_wa08.jpg; d22_wa13.jpg; d22_wa20.jpg",Ánh
+5,Belt khớp bằng chứng nhìn thấy?,N/A,"docs/DECISIONS.md: synthetic source has no adjudicated belt labels; belt=unknown",Ánh
+6,Item đủ cỡ và không phải bộ phận xe?,yes,"d22_wa13.jpg; reports/after/summary.json",Ánh
+7,Box ôm phần nhìn thấy và occluded đúng?,yes,"d22_wa11.jpg; d22_wa14.jpg; d22_wa19.jpg",Ánh
+8,Đã lưu và export XML đủ thuộc tính?,yes,"exports/after/oms.xml; exports/after/pose.xml; reports/after/summary.json",Ánh

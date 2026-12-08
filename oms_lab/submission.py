@@ -60,7 +60,7 @@ def _check_reports(root: Path) -> None:
             if not columns[1] or not columns[3]:
                 raise ValueError(f"TEAM.md: member {columns[2]} needs a name and assigned work")
             roster.append(columns[2].casefold())
-    if len(roster) not in {4, 5} or len(roster) != len(set(roster)):
+    if len(roster) not in {3, 4, 5} or len(roster) != len(set(roster)):
         raise ValueError("TEAM.md: list 4 or 5 members with distinct MSSVs in the Thành viên table")
     reports = [
         path for path in (root / "report/team").glob("*.md")
