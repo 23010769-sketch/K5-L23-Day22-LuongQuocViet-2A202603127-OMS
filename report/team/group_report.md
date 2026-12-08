@@ -37,3 +37,11 @@ python -m oms_lab normalize --input exports/after --manifest work/images.jsonl -
 python -m oms_lab check --input work/after --out reports/after --config config/lab.yaml
 python -m pytest -q
 ```
+
+## CVAT review checkpoint
+
+CVAT review was performed on Pose tasks #34 jobs #36 and #37. All eight pose images
+show one `person` skeleton with 17 points. The four previously open pose review-log
+rows (w01, w03, w04, w05) are now `confirmed`; the remaining checker REVIEW cases
+are retained for Coach manual scoring. Submission decision remains **Hold** until
+the Coach confirms the manual REVIEW cases and the three-person group size.

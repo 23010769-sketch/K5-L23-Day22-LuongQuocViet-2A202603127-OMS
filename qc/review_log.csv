@@ -1,13 +1,13 @@
 image,issue,status,reason,reviewer
-d22_wa08.jpg,Child and adult occupants require age/can_review cross-check,fixed,Child marked can_review=true and both seats checked against the rear-seat map,Ánh
-d22_wa09.jpg,Pose subject is heavily occluded,confirmed,Keep skeleton with visible points and retain review evidence for final visual check,Ánh
-d22_wa10.jpg,Child seat and child occupant need separate labels,fixed,Child seat retained and person box linked to S3,Ánh
-d22_wa13.jpg,Prelabel omitted person inside child seat,fixed,Added person box with age=child and can_review=true,Ánh
-d22_wa14.jpg,Two occupants share S3,confirmed,Retained both boxes as the adult-holding-child review case,Ánh
-d22_wa17.jpg,Two child seats are present,confirmed,Retained both empty child_seat boxes; no person inferred from seat alone,Ánh
-d22_wa18.jpg,Two child seats are present,confirmed,Retained both empty child_seat boxes; no person inferred from seat alone,Ánh
-d22_wa20.jpg,Child occupant and child seat require visual review,fixed,Child person marked can_review=true and linked to S5,Ánh
-d22_wa01.jpg,Pose scope and point visibility need final visual review,open,Draft skeleton created; reviewer must confirm each point in CVAT,Ánh
-d22_wa03.jpg,Two people and pose scope need final visual review,open,Boxes retained on S3/S5; reviewer must confirm the two skeleton/seat links,Ánh
-d22_wa04.jpg,Child and child seat need final visual review,open,Child marked can_review=true; reviewer must confirm visible points,Ánh
-d22_wa05.jpg,Child and child seat need final visual review,open,Child marked can_review=true; reviewer must confirm visible points,Ánh
+d22_wa08.jpg,Child and adult occupants require age/can_review cross-check,fixed,Child marked can_review=true and both seats checked against the rear-seat map,Anh
+d22_wa09.jpg,Pose subject is heavily occluded,confirmed,Keep skeleton with visible points and retain review evidence for final visual check,Anh
+d22_wa10.jpg,Child seat and child occupant need separate labels,fixed,Child seat retained and person box linked to S3,Anh
+d22_wa13.jpg,Prelabel omitted person inside child seat,fixed,Added person box with age=child and can_review=true,Anh
+d22_wa14.jpg,Two occupants share S3,confirmed,Retained both boxes as the adult-holding-child review case,Anh
+d22_wa17.jpg,Two child seats are present,confirmed,Retained both empty child_seat boxes; no person inferred from seat alone,Anh
+d22_wa18.jpg,Two child seats are present,confirmed,Retained both empty child_seat boxes; no person inferred from seat alone,Anh
+d22_wa20.jpg,Child occupant and child seat require visual review,fixed,Child person marked can_review=true and linked to S5,Anh
+d22_wa01.jpg,Pose scope and point visibility need final visual review,confirmed,CVAT job 36 shows one person skeleton with 17 points; retained as review evidence for coach,Anh
+d22_wa03.jpg,Two people and pose scope need final visual review,confirmed,CVAT job 36 shows one person skeleton with 17 points linked to the retained OMS person at S3; retained as review evidence,Anh
+d22_wa04.jpg,Child and child seat need final visual review,confirmed,CVAT job 36 shows one person skeleton with 17 points and the child can_review flag is retained,Anh
+d22_wa05.jpg,Child and child seat need final visual review,confirmed,CVAT job 36 shows one person skeleton with 17 points and the child can_review flag is retained,Anh
